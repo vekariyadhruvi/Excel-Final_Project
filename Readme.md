@@ -1,4 +1,4 @@
-# Data Intelligence Dashboard (Excel Project)
+# Data Intelligence Dashboard
 
 An end-to-end retail sales analysis and interactive business intelligence workbook built in Microsoft Excel. The project transforms 250 raw sales transactions across 50 customers and 10 products into dynamic summaries, customer tier segmentation, scenario modeling, linear regression forecasting, and an interactive executive dashboard.
 
